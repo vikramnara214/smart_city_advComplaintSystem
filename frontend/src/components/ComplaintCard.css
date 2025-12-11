@@ -1,0 +1,185 @@
+/* frontend/src/components/ComplaintCard.css */
+.complaint-card {
+    background: white;
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: 1rem;
+    border-left: 5px solid transparent;
+}
+
+.complaint-card:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.card-id {
+    font-size: 1.1rem;
+    color: #4a5568;
+    margin: 0;
+}
+
+.status-tag {
+    padding: 0.25rem 0.75rem;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.status-pending {
+    background-color: #fefcbf;
+    color: #b7791f;
+}
+
+.status-in-progress {
+    background-color: #bee3f8;
+    color: #2b6cb0;
+}
+
+.status-completed {
+    background-color: #c6f6d5;
+    color: #2f855a;
+}
+
+.status-rejected {
+    background-color: #fed7d7;
+    color: #c53030;
+}
+
+.card-detail {
+    margin: 0.5rem 0;
+    color: #2d3748;
+}
+
+.label {
+    font-weight: 600;
+    color: #4a5568;
+}
+
+.card-description {
+    background: #f7fafc;
+    padding: 1rem;
+    border-radius: 6px;
+    color: #2d3748;
+    margin: 1rem 0;
+    line-height: 1.5;
+}
+
+.card-actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: flex-end;
+    margin-top: 1rem;
+}
+
+.btn-complete,
+.btn-reject,
+.btn-submit-reject {
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-complete {
+    background-color: #38a169;
+    color: white;
+}
+
+.btn-complete:hover {
+    background-color: #2f855a;
+}
+
+.btn-reject {
+    background-color: #e53e3e;
+    color: white;
+}
+
+.btn-reject:hover {
+    background-color: #c53030;
+}
+
+.rejection-area {
+    margin-top: 1rem;
+    background: #fff5f5;
+    padding: 1rem;
+    border-radius: 6px;
+    border: 1px solid #fed7d7;
+}
+
+.rejection-input {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid #cbd5e0;
+    border-radius: 4px;
+    margin-bottom: 0.5rem;
+    min-height: 80px;
+    font-family: inherit;
+}
+
+.btn-submit-reject {
+    background-color: #e53e3e;
+    color: white;
+    width: 100%;
+}
+
+/* --- EMERGENCY / CRITICAL STYLES --- */
+/* Shiny Pulse Animation */
+@keyframes pulse-red {
+    0% {
+        box-shadow: 0 0 0 0 rgba(229, 62, 62, 0.7);
+        transform: scale(1);
+    }
+
+    50% {
+        box-shadow: 0 0 0 15px rgba(229, 62, 62, 0);
+        transform: scale(1.02);
+    }
+
+    100% {
+        box-shadow: 0 0 0 0 rgba(229, 62, 62, 0);
+        transform: scale(1);
+    }
+}
+
+@keyframes shine {
+    0% {
+        background-position: -200% center;
+    }
+
+    100% {
+        background-position: 200% center;
+    }
+}
+
+/* IMPORTANT: Placed after .complaint-card to override background */
+.critical-alert-card {
+    background: linear-gradient(135deg, #fff5f5 0%, #fed7d7 100%) !important;
+    border: 2px solid #e53e3e !important;
+    animation: pulse-red 2s infinite;
+    position: relative;
+    overflow: hidden;
+}
+
+.critical-badge {
+    background: linear-gradient(90deg, #e53e3e, #f56565, #e53e3e);
+    background-size: 200% auto;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    animation: shine 2s linear infinite;
+    box-shadow: 0 2px 4px rgba(229, 62, 62, 0.4);
+}

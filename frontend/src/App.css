@@ -1,0 +1,91 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+/* Add to frontend/src/App.css */
+.navbar {
+  background-color: #333;
+  color: white;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.navbar h1 {
+  margin: 0;
+  font-size: 1.5em;
+}
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  padding: 5px 10px;
+  border-radius: 4px;
+}
+.navbar a:hover {
+  background-color: #555;
+}
+.separator {
+  margin: 0 10px;
+  color: #888;
+}
+.content-container {
+  padding: 20px;
+}
+/* Add to frontend/src/App.css */
+.complaint-card {
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.05);
+}
+.complaint-card.pending { border-left: 5px solid orange; }
+.complaint-card.completed { border-left: 5px solid green; }
+.action-buttons button {
+    margin-right: 10px;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+.tag-water { background-color: #b0e0e6; padding: 4px; border-radius: 3px; font-weight: bold; }
+.tag-road { background-color: #ffe4b5; padding: 4px; border-radius: 3px; font-weight: bold; }
+.tag-electricity { background-color: #ffb6c1; padding: 4px; border-radius: 3px; font-weight: bold; }
+.tag-other { background-color: #eee; padding: 4px; border-radius: 3px; font-weight: bold; }
